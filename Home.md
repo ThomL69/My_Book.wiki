@@ -11,16 +11,16 @@ Cette réalisation a été faite en groupe et le but était de modéliser un run
 Dans cette réalisation, le but était d'apprendre à utiliser l'outil Blender en créant des champignons. Et dans mon cas, j'ai fais des champignons en rajoutant un décor.
 
 ## Le squelette 3D
-
+![Chaan 2022-05-24 17-13-06](https://user-images.githubusercontent.com/84515372/184652093-18632e04-fe44-4881-b4f0-99cdde12068d.gif)
 
 Durant cette réalisation, il fallait d'abord modéliser un squelette avec des formes que l'on voulait et lui planter un script le faisant danser.
 
 ## La physique du monde
-![Chaan_2022-05-24_17-36-10](uploads/ec2ccd89da550902768330acf237a2d0/Chaan_2022-05-24_17-36-10.gif)
+![Chaan 2022-05-24 17-36-10](https://user-images.githubusercontent.com/84515372/184653264-f567baed-02bc-4d99-9480-42d7aae1e6e4.gif)
 
 J'ai créé des sphères en leur rajoutant des propriétés physiques du monde comme la gravité et les collisions au sol, ce qui permet d'avoir l'effet de "rebondissement" des sphères selon la hauteur où elles sont lâchées.
 
 ## Shallow Water
-![Chaan_2022-05-24_17-45-07](uploads/9d71ee43ddb84ac59614efc9c0cfdad1/Chaan_2022-05-24_17-45-07.gif)
+![Chaan 2022-05-24 17-45-07](https://user-images.githubusercontent.com/84515372/184653321-465dd50b-0496-4f78-aef8-785a97a31d33.gif)
 
 J'ai créé un terrain avec l'aspect de l'eau et lorsque j'ajoute une perturbation à un certain point du plan, la perturbation se déploie jusqu'aux limites du plan.
