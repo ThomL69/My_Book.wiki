@@ -7,7 +7,7 @@
 Cette réalisation a été faite en groupe et le but était de modéliser un runner avec la gestion des collisions avec des objets 3D avec différents objets (les murs et les powers up), la génération du parcours, etc. Dans ce jeu, il y a 3 patterns de murs qui changent aléatoirement selon où se trouve le joueur.
 
 ## Les champignons
-![mushroom_forest](uploads/3382e371ba7e87b2b197160c1c66391f/mushroom_forest.png)
+![mushroom_forest](https://user-images.githubusercontent.com/84515372/184646075-87789020-7b27-43bc-862b-980e2d9ca188.png)
 
 Dans cette réalisation, le but était d'apprendre à utiliser l'outil Blender en créant des champignons. Et dans mon cas, j'ai fais des champignons en rajoutant un décor.
 
