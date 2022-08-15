@@ -1,8 +1,7 @@
 # Mes Réalisations
 
 ## Le Runner Game (Error 404)
-
-![gKit_2022-05-24_16-45-38](uploads/c5d400e5958e80fd7f26e18bad6e510f/gKit_2022-05-24_16-45-38.gif)
+![gKit 2022-05-24 16-45-38](https://user-images.githubusercontent.com/84515372/184646193-6cb01baf-0a2d-4741-8761-d0a95494b14f.gif)
 
 Cette réalisation a été faite en groupe et le but était de modéliser un runner avec la gestion des collisions avec des objets 3D avec différents objets (les murs et les powers up), la génération du parcours, etc. Dans ce jeu, il y a 3 patterns de murs qui changent aléatoirement selon où se trouve le joueur.
 
@@ -12,7 +11,7 @@ Cette réalisation a été faite en groupe et le but était de modéliser un run
 Dans cette réalisation, le but était d'apprendre à utiliser l'outil Blender en créant des champignons. Et dans mon cas, j'ai fais des champignons en rajoutant un décor.
 
 ## Le squelette 3D
-![Chaan_2022-05-24_17-13-06](uploads/bc43631187136b26691d97d02542b5f7/Chaan_2022-05-24_17-13-06.gif)
+
 
 Durant cette réalisation, il fallait d'abord modéliser un squelette avec des formes que l'on voulait et lui planter un script le faisant danser.
 
