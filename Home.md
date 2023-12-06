@@ -26,7 +26,7 @@ Dans cette réalisation, le but était d'apprendre à utiliser l'outil Blender e
   <img src="https://user-images.githubusercontent.com/84515372/184652093-18632e04-fe44-4881-b4f0-99cdde12068d.gif" alt="animated" />
 </p>
 
-Durant cette réalisation, il fallait d'abord modéliser un squelette avec des formes que l'on voulait et lui planter un script le faisant danser.
+Durant cette réalisation, il fallait d'abord modéliser un squelette avec des formes que l'on voulait et lui implémenter un script le faisant danser.
 
 ## La physique du monde
 <p align="center">
