@@ -1,4 +1,4 @@
-# Mon projet de Tower Defense de DUT Informatique
+# Projet de Tower Defense du DUT Informatique
 <p align="center">
   <img src="https://user-images.githubusercontent.com/84515372/205859761-fc9ee425-4aae-49e0-a7a2-54c102d7b915.gif" alt="animated" />
 </p>
