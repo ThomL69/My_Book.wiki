@@ -1,5 +1,3 @@
-# Mes Réalisations en Master 1
-
 ## Le Runner Game (Error 404)
 <p align="center">
   <img src="https://user-images.githubusercontent.com/84515372/184646193-6cb01baf-0a2d-4741-8761-d0a95494b14f.gif" alt="animated" />
