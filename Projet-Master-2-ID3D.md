@@ -3,10 +3,10 @@
 
 [Trailer de Daedalus Control](https://user-images.githubusercontent.com/84515372/222698032-470dbf10-b05e-4316-ac34-3c938f142061.mp4)
 
-Avec mon groupe, nous avons créé un jeu de type Puzzle Game,<strong> Daedalus Control</strong>, avec des intervenants de Virtuos Lyon.
-Dans ce projet, j'ai implémenté les déplacements de case par case du personnage sur la face du haut du Rubiks cube mais également les rotations du personnage ainsi que les animations.
+Avec mon groupe, nous avons créé un jeu de type Puzzle Game,<strong> Daedalus Control</strong>, sur le moteur <strong>Unity</strong> avec des intervenants de Virtuos Lyon.  
+Dans ce projet, j'ai implémenté les déplacements du personnage (case par case) sur la face du haut du Rubiks cube mais également les rotations du personnage ainsi que les animations.
 
-Puis après avoir implémenté ces déplacements, il fallait gérer le cas où le personnage est éjecté s'il se trouve sur la
+Puis après avoir implémenté les déplacements et rotations, il fallait effectuer la partie où le personnage pouvait être éjecter s'il se trouvait sur la
 face qui est entrain d'être tourner. Il fallait que le personnage soit éjecté dans la même direction que la rotation faite par le joueur lorsqu'il est dans la carte du monde. On peut voir les résultats que j'ai pu obtenir grâce aux vidéos ci-dessous.
 
 <br>
