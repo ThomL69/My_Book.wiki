@@ -3,7 +3,7 @@
   <img src="https://user-images.githubusercontent.com/84515372/184646193-6cb01baf-0a2d-4741-8761-d0a95494b14f.gif" alt="animated" />
 </p>
 
-Cette réalisation a été faite en groupe et le but était de modéliser un runner avec la gestion des collisions avec des objets 3D avec différents objets (les murs et les powers up), la génération du parcours, etc. Dans ce jeu, il y a 3 patterns de murs qui changent aléatoirement selon où se trouve le joueur.
+Cette réalisation a été faite en groupe et le but était de modéliser un runner avec la gestion des collisions avec des objets 3D (les murs et les powers up), la génération du parcours, etc. Dans ce jeu, j'ai implémenté 3 patterns de murs qui changent aléatoirement selon où se trouve le joueur.
 
 ## Les champignons
 ![mushroom_forest](https://user-images.githubusercontent.com/84515372/184646075-87789020-7b27-43bc-862b-980e2d9ca188.png)
