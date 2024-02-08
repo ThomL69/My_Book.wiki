@@ -1,6 +1,14 @@
-### En cours d'ajouts de projet
-
 # Projet Room Rampage
 
 https://github.com/ThomL69/My_Book/assets/84515372/aa87f6d5-d00c-4a53-a6f3-fd68a6c119fe
 
+
+
+https://github.com/ThomL69/My_Book/assets/84515372/d0a854dc-f66b-4f92-a4fb-b5dbaebebfa7
+
+
+Cette réalisation a été faite en groupe et dans ce projet, je me suis occupé de l'IA des ennemis où ils pourchassent le joueur dès qu'il rentre dans une 
+salle et à une certaine distance du joueur, commence à l'attaquer. J'ai utilisé les <code>Scriptables Object</code> pour donner des points d'attaques différents à chaque ennemi, leurs vitesses de déplacement, etc. 
+
+Je me suis également occupé des UI/UX du jeu qui ont été trouvable sur l'Asset Store de Unity mais aussi sur le site <code>itch.io</code>.
+Les modèles et les animations du joueur et des ennemis ont été récupéré aussi sur l'Asset Store de Unity.
