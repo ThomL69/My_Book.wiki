@@ -17,7 +17,8 @@ Les modèles et les animations du joueur et des ennemis ont été récupéré au
 
 https://github.com/ThomL69/My_Book/assets/84515372/b1ef1cf5-0983-4cf3-ab62-6ceeb829d820
 
-
+Ce mini-projet a été fait sur Unreal Engine et le but du jeu est de collectionner un certain nombre de pièces et d'autres pièces donnent un boost
+de vitesse au joueur (ici le cube) pour se déplacer plus rapidement.
 
 
 
