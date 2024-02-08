@@ -12,3 +12,12 @@ salle et à une certaine distance du joueur, commence à l'attaquer. J'ai utilis
 
 Je me suis également occupé des UI/UX du jeu qui ont été trouvable sur l'Asset Store de Unity mais aussi sur le site <code>itch.io</code>.
 Les modèles et les animations du joueur et des ennemis ont été récupéré aussi sur l'Asset Store de Unity.
+
+# Jeu des Pièces
+
+https://github.com/ThomL69/My_Book/assets/84515372/b1ef1cf5-0983-4cf3-ab62-6ceeb829d820
+
+
+
+
+
