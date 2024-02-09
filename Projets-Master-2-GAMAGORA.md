@@ -8,7 +8,7 @@ https://github.com/ThomL69/My_Book/assets/84515372/d0a854dc-f66b-4f92-a4fb-b5dba
 
 
 Cette réalisation a été faite en groupe et dans ce projet, je me suis occupé de l'IA des ennemis où ils pourchassent le joueur dès qu'il rentre dans une 
-salle et à une certaine distance du joueur, commence à l'attaquer. J'ai utilisé les <code>Scriptables Object</code> pour donner des points d'attaques différents à chaque ennemi, leurs vitesses de déplacement, etc. 
+salle et à partir d'une certaine distance avec le joueur, les ennemis commencent à l'attaquer. J'ai utilisé les <code>Scriptables Object</code> pour donner des caractéristiques différentes aux ennemis qu'on a intégré pour le projet (les points d'attaques, la vitesse de déplacement, etc). 
 
 Je me suis également occupé des UI/UX du jeu qui ont été trouvable sur l'Asset Store de Unity mais aussi sur le site <code>itch.io</code>.
 Les modèles et les animations du joueur et des ennemis ont été récupéré aussi sur l'Asset Store de Unity.
