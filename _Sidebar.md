@@ -1,3 +1,8 @@
+Anglais
+Français
+
+***
+
 ### [Home](https://github.com/ThomL69/My_Book/wiki)
 
 ###  [Projet DUT informatique](https://github.com/ThomL69/My_Book/wiki/Projet-de-Tower-Defense-du-DUT-Informatique)
