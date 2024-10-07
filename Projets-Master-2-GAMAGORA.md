@@ -32,5 +32,5 @@ Dans ce jeu, le joueur incarne Avelyn, une jeune femme récemment décédée qui
 
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b813fe3d-34b5-4e2c-907d-9878c6191370" alt="image_invictus_menu"/>
+  <img src="https://github.com/user-attachments/assets/b813fe3d-34b5-4e2c-907d-9878c6191370" alt="image_invictus_menu" width="960" height="540"/>
 </p>
