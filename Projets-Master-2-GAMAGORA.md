@@ -21,16 +21,17 @@ Ce mini-projet a été fait sur Unreal Engine et le but du jeu est de collection
 pièces qui donnent un boost de vitesse au joueur (ici le cube) pour se déplacer plus rapidement.
 
 # Invictus (en cours de rédaction)
+
+Invictus est un de nos projet de fin d'année de Master 2 à Gamagora réalisé sous Unreal Engine 5. Nous étions une équipe de 17 étudiants dont 5 développeurs et notre but était de réaliser un jeu en 3 mois.
+
 <br>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dc651b2c-1784-43d1-9073-6e72c6d4c273" alt="image_invictus"/>
 </p>
 
-Invictus est un de nos projet de fin d'année de Master 2 à Gamagora réalisé sous Unreal Engine 5. Nous étions une équipe de 17 étudiants dont 5 développeurs et notre but était de réaliser un jeu en 3 mois.
-
 Dans ce jeu, le joueur incarne Avelyn, une jeune femme récemment décédée qui se réveille dans le monde des morts possédée par un démon serpent du nom d'Ika. Pour se libérer de l'emprise de ce démon, elle doit faire équipe avec celui-ci afin qu'Ika puisse retrouver son corps.
 
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b813fe3d-34b5-4e2c-907d-9878c6191370" alt="image_invictus_menu" width="480px" height="270px"/>
+  <img src="https://github.com/user-attachments/assets/b813fe3d-34b5-4e2c-907d-9878c6191370" alt="image_invictus_menu" width="960px" height="540px"/>
 </p>
