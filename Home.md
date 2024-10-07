@@ -3,4 +3,4 @@ durant mon cursus universitaire mais également les travaux que j'ai effectué l
 
 * [Projets Universitaires](https://github.com/ThomL69/My_Book/wiki/R%C3%A9alisation-de-projets-%C3%A0-l'universit%C3%A9)
 
-* [Projets Game Jam]()
+* [Projets Game Jam](https://github.com/ThomL69/My_Book/wiki/R%C3%A9alisation-de-projets-en-game-jam)
