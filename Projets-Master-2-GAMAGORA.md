@@ -57,6 +57,8 @@ Codes du piétinement d’Ika dans BP_Ika :
   <img src="https://github.com/user-attachments/assets/335c3d94-e8ab-437f-b144-669dd8974ca8" alt="image_code_stomp" width="960px" height="540px"/>
 </p>
 
+Dans le code ci-dessus, on ne peut voir que les conditions pour distinguer si le joueur peut activer la capacité de piétinement. Pour effectuer le piétinement j'ai mis une classe Blueprint de type <code>AnimNotify</code>
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/eef0044b-5c98-4645-8599-48753af16f3b" alt="image_code_stomp_anim" width="960px" height="540px"/>
 </p>
