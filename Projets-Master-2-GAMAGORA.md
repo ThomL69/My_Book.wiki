@@ -20,7 +20,7 @@ https://github.com/ThomL69/My_Book/assets/84515372/b1ef1cf5-0983-4cf3-ab62-6ceeb
 Ce mini-projet a été fait sur Unreal Engine et le but du jeu est de collectionner un certain nombre de pièces. On trouve également d'autres 
 pièces qui donnent un boost de vitesse au joueur (ici le cube) pour se déplacer plus rapidement.
 
-# Invictus (en cours de rédaction)
+# Invictus
 
 Invictus est un de nos projet de fin d'année de Master 2 à Gamagora réalisé sous Unreal Engine 5. Nous étions une équipe de 17 étudiants dont 5 développeurs et notre but était de réaliser un jeu en 3 mois.
 
