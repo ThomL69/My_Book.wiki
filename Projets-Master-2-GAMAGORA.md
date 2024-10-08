@@ -45,5 +45,22 @@ Dans ce projet, j’ai réalisé plusieurs éléments dont le GamePlay du person
 
 <br>
 
-Codes du combo de coups et du piétinement d’Ika dans BP_Ika :
+Codes du combo de coups d’Ika dans BP_Ika :
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/46369272-e9c0-4a5e-9d04-a1bf78f2750a" alt="image_codes_combo"/>
+</p>
 
+
+Codes du piétinement d’Ika dans BP_Ika :
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/335c3d94-e8ab-437f-b144-669dd8974ca8" alt="image_code_stomp" width="960px" height="540px"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eef0044b-5c98-4645-8599-48753af16f3b" alt="image_code_stomp_anim" width="960px" height="540px"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/79df54a3-d60c-4255-9e78-4fe6edd27d16" alt="image_code_stomp_notifyer"/>
+</p>
