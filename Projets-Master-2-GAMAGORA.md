@@ -41,7 +41,7 @@ Dans ce projet, j’ai réalisé plusieurs éléments dont le GamePlay du person
 
 |Combo d'Ika|Stomp d'Ika|
 |-|-|
-|![combo_ika_resize](https://github.com/user-attachments/assets/9bec31cd-3dbb-48e1-9bef-83eb6113c4d3)|![ika_stomp](https://github.com/user-attachments/assets/7082c898-f20b-4a04-adea-cc6c95b5de6c)|
+|![combo_ika](https://github.com/user-attachments/assets/54d55866-d351-4707-93d0-f9fd6655490e)|![ika_stomp](https://github.com/user-attachments/assets/218ddcc1-9fc3-45b7-bfd4-ba9334919435)|
 
 <br>
 
