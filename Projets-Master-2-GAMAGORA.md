@@ -57,7 +57,7 @@ Codes du piétinement d’Ika dans BP_Ika :
   <img src="https://github.com/user-attachments/assets/335c3d94-e8ab-437f-b144-669dd8974ca8" alt="image_code_stomp" width="960px" height="540px"/>
 </p>
 
-Dans le code ci-dessus, on ne peut voir que les conditions pour distinguer si le joueur peut activer la capacité de piétinement. Pour effectuer le piétinement j'ai mis une classe Blueprint de type <code>AnimNotify</code>
+Dans le code ci-dessus, on ne peut voir que les conditions pour distinguer si le joueur peut activer la capacité de piétinement. Et pour que le joueur puisse effectuer le piétinement, j'ai créé deux classes Blueprint de type <code>AnimNotify</code> qui sont ajoutées à des frames spécifiques de l'animation du piétinement comme vous pouvez le voir ci-dessous. Le premier <code>AnimNotify</code> va me permettre d'instancier mon FX de craquement et auss il va me permettre d'instancier une classe Blueprint qui m'a servit à savoir si la capacité à toucher des ennemis ou pas.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/eef0044b-5c98-4645-8599-48753af16f3b" alt="image_code_stomp_anim" width="960px" height="540px"/>
@@ -66,3 +66,13 @@ Dans le code ci-dessus, on ne peut voir que les conditions pour distinguer si le
 <p align="center">
   <img src="https://github.com/user-attachments/assets/79df54a3-d60c-4255-9e78-4fe6edd27d16" alt="image_code_stomp_notifyer"/>
 </p>
+
+<br>
+
+Dans ce projet, j'ai également développé les arènes qui font apparaître un nombre limité d'ennemi et ces arènes sont également bloquées comme dans les Souls-like (Dark Souls, Elden Ring, etc) ou d'autres jeux Beat'em up (God of War, Bayonetta, etc). En plus de rendre les arènes bloquantes, des ennemis apparaissent pour attaquer directement le joueur.
+
+https://github.com/user-attachments/assets/524fd753-eb77-4dba-b6ec-8e8b5901065d
+
+Et pour finir, dans ce projet, j'ai également mis en place le système de musique dynamique surtout pour le combat qui varie selon le niveau de folie quand le joueur est dans la forme de démon.
+
+Le jeu est est disponible sur itch.io : https://gamagora.itch.io/invictus
