@@ -39,16 +39,11 @@ Dans ce jeu, le joueur incarne Avelyn, une jeune femme récemment décédée qui
 Dans ce projet, j’ai réalisé plusieurs éléments dont le GamePlay du personnage d’Ika qui est le combat au corps à corps. Ika peut effectuer un combo de 3 coups pour taper les ennemis et gagner de la folie afin de rester en forme de démon. Ika peut également se protéger des coups pour ainsi perdre de la folie et revenir à la forme humaine (Avelyn). De plus, il possède une capacité de piétinement pour attaquer un grand groupe d’ennemis qui encercleraient le joueur.
 <br>
 
-<p>
-<video src="[LINK](https://github.com/user-attachments/assets/9ed685bf-0d15-483d-9412-13407d3e9bca)" controls="controls" style="max-width: 730px;">
-</video>
-</p>
-
 |Combo d'Ika|Stomp d'Ika|
 |-|-|
-|![Combo Ika]()|![Stomp d'Ika](https://github.com/user-attachments/assets/3ec399c8-645c-424c-b6ee-2b439ff4a694)|
-
+|![combo_ika_resize](https://github.com/user-attachments/assets/9bec31cd-3dbb-48e1-9bef-83eb6113c4d3)|![ika_stomp](https://github.com/user-attachments/assets/7082c898-f20b-4a04-adea-cc6c95b5de6c)|
 
 <br>
+
 Codes du combo de coups et du piétinement d’Ika dans BP_Ika :
 
