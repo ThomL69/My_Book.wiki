@@ -19,7 +19,7 @@ De plus, je me suis occupé de l'IA des ennemis qui est une IA simple. C'est-à-
 
 |Détection des ennemis|Mise à jour de la détection des ennemis|
 |-|-|
-|![detection_before](https://github.com/user-attachments/assets/57bc3f96-886c-4ebe-bdc6-ce3a96e7e7b7)|![detection_updated](https://github.com/user-attachments/assets/66a7d02f-68f5-44a1-b118-177cfd0f0bca)|
+|![detection_before-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/3651e872-a5a5-43a3-b474-b99b071a143e)|![detection_updated-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/5a880bd4-a4b4-4fa6-80ff-6b0866fb09a1)|
 
 Et pour finir, je me suis occupé de l'intégration des UI du menu de départ et de l'intégration d'événement sur les boutons.
 
